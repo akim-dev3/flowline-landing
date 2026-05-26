@@ -5,7 +5,7 @@ A fully responsive landing page for a fictional project management SaaS product.
 **[Live Demo →](https://akim-dev3.github.io/flowline-landing)**
 
 ![Flowline Preview](preview.png)
-
+ 
 ---
 
 ## Overview
@@ -27,13 +27,13 @@ Flowline is a concept product for team task management. The landing page covers 
 
 ## Tech Stack
 
-| Layer | Technology |
-|---|---|
-| Markup | HTML5 (semantic) |
-| Styling | CSS3 (custom properties, Grid, Flexbox) |
-| Behaviour | Vanilla JavaScript |
-| Fonts | Google Fonts (DM Sans, Instrument Serif) |
-| Deploy | GitHub Pages |
+| Layer     | Technology                               |
+| --------- | ---------------------------------------- |
+| Markup    | HTML5 (semantic)                         |
+| Styling   | CSS3 (custom properties, Grid, Flexbox)  |
+| Behaviour | Vanilla JavaScript                       |
+| Fonts     | Google Fonts (DM Sans, Instrument Serif) |
+| Deploy    | GitHub Pages                             |
 
 ---
 
